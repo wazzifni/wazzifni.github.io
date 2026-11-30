@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>وظفني: وظائف السودان، كل يوم</title>
+<meta name="description" content="كل وظائف السودان في مكان واحد. نجمع الوظائف من مواقع التوظيف السودانية ونرتبها لك حسب المدينة وتاريخ الإغلاق، مجاناً.">
+<style>
+  :root {
+    --page: #0d1b2e;
+    --ink: #f1ede6;
+    --ink2: #a9b4c6;
+    --ink4: #5a6678;
+    --line: #24344c;
+    --accent: #e8823a;
+    --panel: #15263d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--page);
+    color: var(--ink);
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 34px; margin: 0 0 4px; }
+  h2 { font-size: 21px; margin: 36px 0 12px; }
+  .count { color: var(--accent); font-weight: 700; margin: 0 0 12px; }
+  .intro { color: var(--ink); margin: 0 0 24px; }
+  .hero { width: 100%; border-radius: 14px; display: block; }
+  .credit { color: var(--ink2); font-size: 12px; margin: 8px 0 0; }
+  label.flabel { display: block; color: var(--ink2); font-size: 13px; margin: 18px 0 6px; }
+  input#q {
+    width: 100%; height: 44px; padding: 0 16px;
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--panel); color: var(--ink); font: inherit;
+  }
+  input#q:focus { border-color: var(--accent); outline: none; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    border: 1px solid var(--line); border-radius: 6px;
+    background: var(--panel); color: var(--ink);
+    padding: 8px 14px; font: inherit; cursor: pointer;
+  }
+  .chip:hover { border-color: var(--accent); }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #1a1208; font-weight: 700; }
+  .ad {
+    margin: 28px 0; padding: 26px 16px; text-align: center;
+    border: 1px dashed var(--line); border-radius: 8px; background: var(--panel);
+  }
+  .ad small { display: block; color: var(--ink2); letter-spacing: .04em; }
+  .ad span { color: var(--ink2); }
+  .job { padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .job:last-child { border-bottom: 0; }
+  .job .t { font-weight: 700; }
+  .job .m { color: var(--ink2); }
+  .job .f { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-top: 4px; }
+  .job .d { color: var(--ink2); }
+  .job .d.k { color: var(--accent); font-weight: 700; }
+  a { color: var(--ink); }
+  a.apply { text-decoration: underline; }
+  a.apply:hover { color: var(--accent); }
+  .empty { color: var(--ink2); }
+  .note {
+    background: var(--panel); border-radius: 8px; padding: 16px 18px; margin-top: 16px;
+  }
+  .note b { display: block; margin-bottom: 4px; }
+  .muted { color: var(--ink2); }
+  footer { margin-top: 40px; color: var(--ink2); font-size: 13px; }
+  @media (min-width: 768px) {
+    .jobs { display: grid; grid-template-columns: 1fr 1fr; column-gap: 36px; }
+    .job { border-bottom: 1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>وظفني</h1>
+  <p class="count" id="count"></p>
+  <p class="intro">كل وظائف السودان في مكان واحد. نجمع الوظائف من مواقع التوظيف السودانية ونرتبها لك حسب المدينة وتاريخ الإغلاق، مجاناً.</p>
+  <img class="hero" src="photo.jpg" alt="الخرطوم على ضفاف النيل عند جزيرة توتي">
+  <p class="credit">الخرطوم عند جزيرة توتي، عبر ويكيميديا كومنز.</p>
+
+  <h2>ابحث ورشّح</h2>
+  <label class="flabel" for="q">المسمى الوظيفي أو المنظمة</label>
+  <input id="q" type="text" autocomplete="off">
+  <label class="flabel">المجال</label>
+  <div class="chips" id="fields"></div>
+  <label class="flabel">الولاية</label>
+  <div class="chips" id="regions"></div>
+  <label class="flabel">الإغلاق</label>
+  <div class="chips" id="closings"></div>
+
+  <div class="ad"><small>إعلان</small><span>مساحة إعلانية متاحة</span></div>
+
+  <h2 id="listhead"></h2>
+  <div class="jobs" id="jobs"></div>
+
+  <div class="ad"><small>إعلان</small><span>مساحة إعلانية متاحة</span></div>
+
+  <h2>عن وظفني</h2>
+  <p>وظفني موقع سوداني يجمع الوظائف المنشورة كل يوم في مكان واحد، مجاني للباحثين عن عمل ويعتمد على الإعلانات. التقديم يتم على موقع الجهة الناشرة نفسها.</p>
+  <p>مصادر اليوم: <a href="https://www.sudanjob.net/">sudanjob.net</a> و <a href="https://sudancareer.com/">sudancareer.com</a>.</p>
+  <div class="note"><b>النسخة الأولى</b><span class="muted" id="noteline">مواعيد الإغلاق كما نشرتها الجهات. القائمة تتحدث يومياً من المصادر نفسها.</span></div>
+
+  <footer id="fresh"></footer>
+</div>
+
+<script>
+const AR_D = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+const arNum = v => String(v).replace(/\d/g, d => AR_D[+d]);
+const AR_M = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const arDate = iso => { const [y,m,d] = iso.split('-').map(Number); return `${arNum(d)} ${AR_M[m-1]} ${arNum(y)}`; };
+
+const REGIONS = ['الخرطوم','كردفان','النيل الأبيض','بورتسودان','دارفور','القضارف','النيل الأزرق','كسلا','مناطق أخرى'];
+const FIELD_DEFS = [
+  ['صحة وتغذية', ['health','medical','pharmac','mhpss','nutrition','physiotherap']],
+  ['لوجستيات ونقل', ['logistic','supply chain','warehouse','driver','transport','customs']],
+  ['مالية وإدارية', ['finance','admin','human resources','hr ','grants','compliance','partnership','liaison']],
+  ['متابعة وتقييم وبيانات', ['meal','monitoring','evaluation','enumerat','accountab']],
+  ['حماية', ['protection','safeguarding','gender','peacebuilding','case management']],
+  ['أمن وسلامة', ['safety','security','humanitarian access']],
+  ['برامج وإدارة', ['program','project','manager','coordinator','director','consultant','advisor','capacity building','communications','awards','officer']],
+  ['فنية وزراعة', ['engineer','construction','technical','agronomist','livestock','wash']],
+];
+function fieldOf(j){ const t = (j.title+' '+j.org).toLowerCase(); for (const [n,ks] of FIELD_DEFS) if (ks.some(k=>t.includes(k))) return n; return 'أخرى'; }
+const CLOSING_OPTS = [['','الكل'],['today','يُغلق اليوم'],['3d','خلال ٣ أيام'],['week','خلال أسبوع'],['later','أكثر من أسبوع'],['unknown','غير محدد']];
+let TODAY = '';
+function closingBucket(iso){
+  if (!iso) return 'unknown';
+  const days = (Date.parse(iso) - Date.parse(TODAY)) / 86400000;
+  if (days <= 0) return 'today';
+  if (days <= 3) return '3d';
+  if (days <= 7) return 'week';
+  return 'later';
+}
+
+let JOBS = [];
+const state = { q:'', region:'', field:'', closing:'' };
+
+function chips(el, options, current, onPick){
+  el.innerHTML = '';
+  for (const [value, label] of options){
+    const b = document.createElement('button');
+    b.className = 'chip' + (current === value ? ' on' : '');
+    b.textContent = label;
+    b.type = 'button';
+    b.onclick = () => onPick(value);
+    el.appendChild(b);
+  }
+}
+
+function render(){
+  const q = state.q.trim().toLowerCase();
+  const filtered = JOBS.filter(j =>
+    (!state.region || j.regions.includes(state.region)) &&
+    (!state.field || fieldOf(j) === state.field) &&
+    (!state.closing || closingBucket(j.closing) === state.closing) &&
+    (!q || j.title.toLowerCase().includes(q) || j.org.toLowerCase().includes(q) || j.location.toLowerCase().includes(q))
+  );
+  document.getElementById('count').textContent = `${arNum(JOBS.length)} وظيفة مفتوحة`;
+  document.getElementById('listhead').textContent = state.region ? `وظائف ${state.region} (${arNum(filtered.length)})` : `أحدث الوظائف (${arNum(filtered.length)})`;
+
+  chips(document.getElementById('fields'),
+    [['','الكل']].concat(FIELD_DEFS.map(([n])=>[n,n]), [['أخرى','أخرى']])
+      .map(([v,l]) => [v, `${l} (${arNum(v==='' ? JOBS.length : JOBS.filter(j=>fieldOf(j)===v).length)})`]),
+    state.field, v => { state.field = v; render(); });
+  chips(document.getElementById('regions'),
+    [['','الكل']].concat(REGIONS.map(r=>[r,r]))
+      .map(([v,l]) => [v, `${l} (${arNum(v==='' ? JOBS.length : JOBS.filter(j=>j.regions.includes(v)).length)})`]),
+    state.region, v => { state.region = v; render(); });
+  chips(document.getElementById('closings'),
+    CLOSING_OPTS.map(([v,l]) => [v, `${l} (${arNum(v==='' ? JOBS.length : JOBS.filter(j=>closingBucket(j.closing)===v).length)})`]),
+    state.closing, v => { state.closing = v; render(); });
+
+  const box = document.getElementById('jobs');
+  box.innerHTML = '';
+  if (!filtered.length){
+    const p = document.createElement('p'); p.className = 'empty';
+    p.textContent = 'لا توجد وظائف مطابقة الآن. جرّب كلمة أخرى أو وسّع الترشيح.';
+    box.appendChild(p); return;
+  }
+  for (const j of filtered){
+    const d = document.createElement('div'); d.className = 'job';
+    const when = j.closing ? (j.closing === TODAY ? 'يُغلق اليوم' : `يُغلق ${arDate(j.closing)}`) : 'الإغلاق غير محدد';
+    d.innerHTML = `<div class="t"></div><div class="m"></div>
+      <div class="f"><span class="d${j.closing ? ' k' : ''}"></span><a class="apply" target="_blank" rel="noopener">التفاصيل والتقديم</a></div>`;
+    d.querySelector('.t').textContent = j.title;
+    d.querySelector('.m').textContent = j.org + (j.location ? ' · ' + j.location : '');
+    d.querySelector('.d').textContent = when;
+    d.querySelector('a').href = j.url;
+    box.appendChild(d);
+  }
+}
+
+fetch('jobs.json').then(r => r.json()).then(data => {
+  JOBS = data.jobs;
+  TODAY = data.generated;
+  const [y,m,dd] = data.generated.split('-').map(Number);
+  document.getElementById('fresh').textContent = `رُوجعت الوظائف في ${arNum(dd)} ${AR_M[m-1]} ${arNum(y)}. لا يُقدَّم على أي وظيفة من هذه الصفحة نفسها.`;
+  document.getElementById('q').addEventListener('input', e => { state.q = e.target.value; render(); });
+  render();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+name: Refresh jobs
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Scrape job boards
+        run: python scripts/update_jobs.py || test $? -eq 2
+      - name: Commit if changed
+        run: |
+          git config user.name "wazzafni-bot"
+          git config user.email "actions@github.com"
+          git add jobs.json
+          git diff --cached --quiet || git commit -m "Daily jobs refresh"
+          git push
