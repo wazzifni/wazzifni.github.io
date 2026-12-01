@@ -1,110 +1,6 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "jobs": [
-  {
-   "title": "Base Manager",
-   "org": "DRC",
-   "location": "Abujubeiha",
-   "closing": "2026-11-30",
-   "url": "https://sudancareer.com/drc/base-manager-abujubeiha/",
-   "source": "sudancareer.com",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Pharmacist/Supply Chain Officer",
-   "org": "Medical Teams International",
-   "location": "White Nile",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17201",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Roving Construction Engineer",
-   "org": "Medical Teams International",
-   "location": "White Nile",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17202",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Case Management Assistant-BMZ",
-   "org": "Plan International",
-   "location": "3 in White Nile (Kosti/Umrimta/Aljabalain) and one in South Kordofan (Lerri)",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17189",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Child Protection in Emergencies (CPiE) Coordinator (BMZ Project)",
-   "org": "Plan International",
-   "location": "White Nile - Kosti with 30% coverage Kordofan offices",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17180",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "كردفان"
-   ]
-  },
-  {
-   "title": "FSL/Livelihood Officer- BMZ",
-   "org": "Plan International",
-   "location": "White Nile -Kosti",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17181",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Finance and Grants Coordinator- BMZ Project",
-   "org": "Plan International",
-   "location": "White Nile 70% North Kordofan 30%",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17188",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Project Manager - BMZ",
-   "org": "Plan International",
-   "location": "White Nile 70% North Kordofan 30%",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17187",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Admin/Logistics Officer",
-   "org": "The Carter Center",
-   "location": "Khartoum & Kassala",
-   "closing": "2026-11-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17176",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم",
-    "كسلا"
-   ]
-  },
   {
    "title": "Human Resources Officer",
    "org": "Action Against Hunger Spain",
@@ -294,6 +190,17 @@
    ]
   },
   {
+   "title": "Human Resources Officer",
+   "org": "Catholic Relief Services",
+   "location": "North Darfur - Tawila",
+   "closing": "2026-12-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17247",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
    "title": "Agronomist",
    "org": "ICRC",
    "location": "Port Sudan",
@@ -313,6 +220,39 @@
    "source": "sudanjob.net",
    "regions": [
     "بورتسودان"
+   ]
+  },
+  {
+   "title": "MARKET SYSTEMS DEVELOPMENT OFFICER - Kassala",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17249",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "MOBILITY ATTENDANT/ DRIVER",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17251",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "Safeguarding Manager",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17250",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
    ]
   },
   {
@@ -616,6 +556,17 @@
    "source": "sudanjob.net",
    "regions": [
     "القضارف"
+   ]
+  },
+  {
+   "title": "Safeguarding Officer",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-14",
+   "url": "https://www.sudanjob.net/jobview.php?id=17248",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
    ]
   },
   {
