@@ -1,72 +1,6 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "jobs": [
-  {
-   "title": "Human Resources Officer",
-   "org": "Action Against Hunger Spain",
-   "location": "Ad Damazin",
-   "closing": "2026-12-01",
-   "url": "https://www.sudanjob.net/jobview.php?id=17215",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأزرق"
-   ]
-  },
-  {
-   "title": "Consortium MEAL Manager",
-   "org": "Medical Teams International",
-   "location": "White Nile",
-   "closing": "2026-12-01",
-   "url": "https://www.sudanjob.net/jobview.php?id=17203",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Health& Nutrition Program Manager",
-   "org": "Save the Children International",
-   "location": "Duty Station Tawila with frequents travel across Darfur",
-   "closing": "2026-12-01",
-   "url": "https://www.sudanjob.net/jobview.php?id=17200",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Supply Chain Officer",
-   "org": "Save the Children International",
-   "location": "Nyala",
-   "closing": "2026-12-01",
-   "url": "https://www.sudanjob.net/jobview.php?id=17206",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Programme Budget Officer",
-   "org": "UNICEF",
-   "location": "",
-   "closing": "2026-12-01",
-   "url": "https://sudancareer.com/unicef/programme-budget-officer-2/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Child Protection and Safeguarding Specialist",
-   "org": "World Vision International",
-   "location": "Khartoum",
-   "closing": "2026-12-01",
-   "url": "https://www.sudanjob.net/jobview.php?id=17212",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Food Security and Livelihood Officer",
    "org": "Action Against Hunger Spain",
@@ -234,28 +168,6 @@
    ]
   },
   {
-   "title": "MOBILITY ATTENDANT/ DRIVER",
-   "org": "Mercy Corps",
-   "location": "Kassala",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17251",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
-   ]
-  },
-  {
-   "title": "Safeguarding Manager",
-   "org": "Mercy Corps",
-   "location": "Kassala",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17250",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
-   ]
-  },
-  {
    "title": "Safety, Humanitarian Access and  Liaison Director",
    "org": "Save the Children International",
    "location": "Khartoum- Country Office",
@@ -336,6 +248,17 @@
     "الخرطوم",
     "النيل الأبيض",
     "القضارف"
+   ]
+  },
+  {
+   "title": "Safeguarding Manager",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-09",
+   "url": "https://www.sudanjob.net/jobview.php?id=17250",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
    ]
   },
   {
@@ -559,11 +482,33 @@
    ]
   },
   {
+   "title": "Senior Finance Manager  Partnership Management",
+   "org": "International Rescue Committee",
+   "location": "HR POOL",
+   "closing": "2026-12-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17252",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "Safeguarding Officer",
    "org": "Catholic Relief Services",
-   "location": "East Darfur - El Deian",
-   "closing": "2026-12-14",
-   "url": "https://www.sudanjob.net/jobview.php?id=17248",
+   "location": "Tawila",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17253",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officer  Accountability",
+   "org": "Catholic Relief Services",
+   "location": "Tawila",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17254",
    "source": "sudanjob.net",
    "regions": [
     "دارفور"
