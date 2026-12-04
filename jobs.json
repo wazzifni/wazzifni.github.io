@@ -1,83 +1,6 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "jobs": [
-  {
-   "title": "Communications Officer",
-   "org": "Human Appeal UK",
-   "location": "Main office Khartoum -Sudan",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17196",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Driver Light vehicles",
-   "org": "ICRC",
-   "location": "Kassala",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17204",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
-   ]
-  },
-  {
-   "title": "Housekeeper",
-   "org": "ICRC",
-   "location": "Khartoum",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17213",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Awards and Partnership Coordinator",
-   "org": "Relief International",
-   "location": "North Darfur - Tawila",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17222",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "MEAL Officer",
-   "org": "Save the Children",
-   "location": "EL Obeid",
-   "closing": "2026-12-03",
-   "url": "https://sudancareer.com/sci/meal-officer-el-obeid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Monitoring, Evaluation, Accountability & Learning - (MEAL)Coordinator",
-   "org": "Save the Children International",
-   "location": "El- Obyed",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17210",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Monitoring, Evaluation,Accounatbility & Learning (MEAL) Officer",
-   "org": "Save the Children International",
-   "location": "North Kordofan-EL Obeid",
-   "closing": "2026-12-03",
-   "url": "https://www.sudanjob.net/jobview.php?id=17211",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
   {
    "title": "Liaison Intern",
    "org": "World Vision International",
@@ -460,6 +383,17 @@
    ]
   },
   {
+   "title": "Case Management Assistant",
+   "org": "Plan International",
+   "location": "Abou karshola-SK",
+   "closing": "2026-12-10",
+   "url": "https://www.sudanjob.net/jobview.php?id=17270",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "Child Protection in Emergencies Officer",
    "org": "Plan International",
    "location": "Al Obaid",
@@ -506,12 +440,12 @@
   {
    "title": "Nutrition Officer",
    "org": "Plan International",
-   "location": "Abassyia Field Office",
+   "location": "Kadugli, Rif Shargi",
    "closing": "2026-12-10",
-   "url": "https://www.sudanjob.net/jobview.php?id=17262",
+   "url": "https://www.sudanjob.net/jobview.php?id=17264",
    "source": "sudanjob.net",
    "regions": [
-    "مناطق أخرى"
+    "كردفان"
    ]
   },
   {
@@ -534,6 +468,28 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "FSL Project Manager",
+   "org": "Alsalam Organization for Rehabilitation and Development",
+   "location": "Madani - Janoub Algezira",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17265",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Consultancy Announcement for the Development of Sudans National Social and Behavior Change Strategy for the Health Sector",
+   "org": "International Planned Parenthood Federation IPPF",
+   "location": "Khartoum",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17267",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
    ]
   },
   {
@@ -570,6 +526,17 @@
    ]
   },
   {
+   "title": "Grants and Compliance Officer",
+   "org": "CIVIC",
+   "location": "Khartoum",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17266",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "Safeguarding Officer",
    "org": "Catholic Relief Services",
    "location": "Tawila",
@@ -592,6 +559,28 @@
    ]
   },
   {
+   "title": "Liaison Officer",
+   "org": "MAG",
+   "location": "Khartoum",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17273",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Support Services Coordinator",
+   "org": "MAG",
+   "location": "Khartoum",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17275",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "Re Advertised - Finance Manager  Analysis & Audits",
    "org": "Save the Children International",
    "location": "Khartoum",
@@ -600,6 +589,72 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "MECHANIC - Readvertisement",
+   "org": "Medecins Sans Frontieres Holland",
+   "location": "Khartoum",
+   "closing": "2026-12-17",
+   "url": "https://www.sudanjob.net/jobview.php?id=17272",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Human Resources Officer Senior",
+   "org": "Catholic Relief Services",
+   "location": "Khartoum",
+   "closing": "2026-12-18",
+   "url": "https://www.sudanjob.net/jobview.php?id=17268",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "MEAL Officer",
+   "org": "Danish Refugee Council",
+   "location": "Omdurman",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17276",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Partnership Officer",
+   "org": "Danish Refugee Council",
+   "location": "Omdurman",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17274",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Protection Assistant",
+   "org": "Danish Refugee Council",
+   "location": "Omdurman",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17278",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Protection Officer",
+   "org": "Danish Refugee Council",
+   "location": "Omdurman",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17277",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -633,6 +688,17 @@
    "source": "sudancareer.com",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "IC National Electrical Engineering Consultant for Technical Support- Red Sea",
+   "org": "UNDP",
+   "location": "",
+   "closing": "",
+   "url": "https://sudancareer.com/undp/ic-national-electrical-engineering-consultant/",
+   "source": "sudancareer.com",
+   "regions": [
+    "مناطق أخرى"
    ]
   }
  ]
