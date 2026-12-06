@@ -1,29 +1,6 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "jobs": [
-  {
-   "title": "Supply Chain Officer",
-   "org": "Action Against Hunger Spain",
-   "location": "Port Sudan \\ Khartoum",
-   "closing": "2026-12-05",
-   "url": "https://www.sudanjob.net/jobview.php?id=17214",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم",
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "MEAL Assistant",
-   "org": "Mercy Corps",
-   "location": "Kadugli",
-   "closing": "2026-12-05",
-   "url": "https://www.sudanjob.net/jobview.php?id=17245",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
   {
    "title": "Human Resources Officer",
    "org": "Catholic Relief Services",
@@ -427,17 +404,6 @@
    ]
   },
   {
-   "title": "Nutrition Officer",
-   "org": "Plan International",
-   "location": "Kadugli, Rif Shargi",
-   "closing": "2026-12-10",
-   "url": "https://www.sudanjob.net/jobview.php?id=17264",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
    "title": "Safeguarding Officer",
    "org": "Plan International",
    "location": "Khartoum",
@@ -501,6 +467,39 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Child Protection in Emergency Coordinator",
+   "org": "Plan International",
+   "location": "Al Obaid",
+   "closing": "2026-12-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17280",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "FSL/(CVA) Project Coordinator",
+   "org": "Plan International",
+   "location": "Abassyia -Field Office",
+   "closing": "2026-12-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17279",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Nutrition Officer",
+   "org": "Plan International",
+   "location": "Kadugli, Rif Shargi",
+   "closing": "2026-12-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17282",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
    ]
   },
   {
@@ -655,6 +654,17 @@
    "source": "sudancareer.com",
    "regions": [
     "النيل الأبيض"
+   ]
+  },
+  {
+   "title": "Supply Chain Officer",
+   "org": "Action Against Hunger",
+   "location": "Port Sudan",
+   "closing": "",
+   "url": "https://sudancareer.com/aah-action-against-hunger/supply-chain-officer-port-sudan/",
+   "source": "sudancareer.com",
+   "regions": [
+    "بورتسودان"
    ]
   },
   {
