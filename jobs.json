@@ -1,61 +1,6 @@
 {
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "jobs": [
-  {
-   "title": "Human Resources Officer",
-   "org": "Catholic Relief Services",
-   "location": "North Darfur - Tawila",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17247",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Agronomist",
-   "org": "ICRC",
-   "location": "Port Sudan",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17219",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Flying Livestock specialist",
-   "org": "ICRC",
-   "location": "Port Sudan",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17220",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "MARKET SYSTEMS DEVELOPMENT OFFICER - Kassala",
-   "org": "Mercy Corps",
-   "location": "Kassala",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17249",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
-   ]
-  },
-  {
-   "title": "Safety, Humanitarian Access and  Liaison Director",
-   "org": "Save the Children International",
-   "location": "Khartoum- Country Office",
-   "closing": "2026-12-06",
-   "url": "https://www.sudanjob.net/jobview.php?id=17205",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Gender and Protection Officer",
    "org": "Concern Worldwide",
@@ -417,12 +362,12 @@
   {
    "title": "Partnership Program Technical Officer",
    "org": "Relief International",
-   "location": "Northern State- Dongola",
-   "closing": "2026-12-11",
-   "url": "https://www.sudanjob.net/jobview.php?id=17263",
+   "location": "North Darfur -Tawila",
+   "closing": "2026-12-10",
+   "url": "https://www.sudanjob.net/jobview.php?id=17290",
    "source": "sudanjob.net",
    "regions": [
-    "مناطق أخرى"
+    "دارفور"
    ]
   },
   {
@@ -442,6 +387,127 @@
    "location": "Khartoum",
    "closing": "2026-12-12",
    "url": "https://www.sudanjob.net/jobview.php?id=17267",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "STOREKEEPER",
+   "org": "Medecins sans Frontieres",
+   "location": "Port Sudan",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17284",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
+   "title": "Agriculture and Food Systems Officer - THRIVE Project",
+   "org": "Mercy Corps",
+   "location": "Al Gadaref",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17286",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Enterprise and Food Systems Officer-THRIVE",
+   "org": "Mercy Corps",
+   "location": "Al Gadaref",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17285",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Finance Assistant - Atbara",
+   "org": "Mercy Corps",
+   "location": "Atbara",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17287",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "MECHANICAL ENGINEER OFFICER",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17297",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "MEL Coordinator - Atbara",
+   "org": "Mercy Corps",
+   "location": "Atbara",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17288",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Monitoring, Evaluation and Learning (MEL) Coordinator",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17298",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "PARTNERSHIP OFFICER",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17294",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "Peacebuilding Coordinator",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17291",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "SOLAR ENERGY ENGINEER",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17293",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "Senior Grants and Partnership Officer",
+   "org": "Mercy Corps",
+   "location": "Atbara - Khartoum",
+   "closing": "2026-12-12",
+   "url": "https://www.sudanjob.net/jobview.php?id=17289",
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
@@ -591,11 +657,33 @@
    ]
   },
   {
+   "title": "TRANSPORT AND CUSTOMS SUPERVISOR  (PORT SUDAN)",
+   "org": "Medecins sans Frontieres France",
+   "location": "Port Sudan",
+   "closing": "2026-12-17",
+   "url": "https://www.sudanjob.net/jobview.php?id=17292",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
    "title": "Human Resources Officer Senior",
    "org": "Catholic Relief Services",
    "location": "Khartoum",
    "closing": "2026-12-18",
    "url": "https://www.sudanjob.net/jobview.php?id=17268",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "PURCHASING OFFICER  KHARTOUM",
+   "org": "Medecins sans Frontieres France",
+   "location": "Khartoum",
+   "closing": "2026-12-18",
+   "url": "https://www.sudanjob.net/jobview.php?id=17296",
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
