@@ -1,65 +1,6 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "jobs": [
-  {
-   "title": "Gender and Protection Officer",
-   "org": "Concern Worldwide",
-   "location": "Muglad, West Kordofan",
-   "closing": "2026-12-07",
-   "url": "https://www.sudanjob.net/jobview.php?id=17209",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Peacebuilding and Community Engagement Officer",
-   "org": "Concern Worldwide",
-   "location": "Muglad, West Kordofan",
-   "closing": "2026-12-07",
-   "url": "https://www.sudanjob.net/jobview.php?id=17208",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "WASH Officer",
-   "org": "Concern Worldwide",
-   "location": "Muglad, West Kordofan",
-   "closing": "2026-12-07",
-   "url": "https://www.sudanjob.net/jobview.php?id=17207",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Finance Assistant",
-   "org": "Norwegian Church Aid",
-   "location": "Gedarif",
-   "closing": "2026-12-07",
-   "url": "https://www.sudanjob.net/jobview.php?id=17246",
-   "source": "sudanjob.net",
-   "regions": [
-    "القضارف"
-   ]
-  },
-  {
-   "title": "Data Enumerators",
-   "org": "World Vision International",
-   "location": "Khartoum, Blue Nile, South Kordofan, White Nile or Red Sea",
-   "closing": "2026-12-07",
-   "url": "https://www.sudanjob.net/jobview.php?id=17244",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم",
-    "بورتسودان",
-    "النيل الأبيض",
-    "كردفان",
-    "النيل الأزرق"
-   ]
-  },
   {
    "title": "Nutrition Advisor",
    "org": "Medical Teams International",
@@ -536,6 +477,17 @@
    ]
   },
   {
+   "title": "MEL Officer",
+   "org": "Mercy Corps",
+   "location": "Al Gadaref",
+   "closing": "2026-12-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17305",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "Child Protection in Emergency Coordinator",
    "org": "Plan International",
    "location": "Al Obaid",
@@ -591,6 +543,17 @@
    ]
   },
   {
+   "title": "Partner Safeguarding Sr. Officer",
+   "org": "Catholic Relief Services",
+   "location": "El Genina",
+   "closing": "2026-12-15",
+   "url": "https://www.sudanjob.net/jobview.php?id=17303",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "Safeguarding Officer",
    "org": "Catholic Relief Services",
    "location": "Tawila",
@@ -643,6 +606,28 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Site Management Assistant",
+   "org": "Danish Refugee Council",
+   "location": "EL-Obeid",
+   "closing": "2026-12-16",
+   "url": "https://www.sudanjob.net/jobview.php?id=17302",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
+   "title": "WASH & Infrastructure Assistant",
+   "org": "Danish Refugee Council",
+   "location": "EL-Obeid",
+   "closing": "2026-12-16",
+   "url": "https://www.sudanjob.net/jobview.php?id=17301",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
    ]
   },
   {
@@ -731,6 +716,17 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Country Assistant HR Coordinator",
+   "org": "GOAL Ireland",
+   "location": "Port Sudan / Omdurman",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17304",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
    ]
   },
   {
