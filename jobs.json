@@ -1,30 +1,6 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "jobs": [
-  {
-   "title": "Nutrition Advisor",
-   "org": "Medical Teams International",
-   "location": "Khartoum (Or any other location White Nile, Gedaref)",
-   "closing": "2026-12-09",
-   "url": "https://www.sudanjob.net/jobview.php?id=17216",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم",
-    "النيل الأبيض",
-    "القضارف"
-   ]
-  },
-  {
-   "title": "Safeguarding Manager",
-   "org": "Mercy Corps",
-   "location": "Kassala",
-   "closing": "2026-12-09",
-   "url": "https://www.sudanjob.net/jobview.php?id=17250",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
-   ]
-  },
   {
    "title": "Physiotherapist",
    "org": "Humanity and Inclusion",
@@ -554,17 +530,6 @@
    ]
   },
   {
-   "title": "Partner Safeguarding Sr. Officer",
-   "org": "Catholic Relief Services",
-   "location": "El Genina",
-   "closing": "2026-12-15",
-   "url": "https://www.sudanjob.net/jobview.php?id=17303",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
    "title": "Safeguarding Officer",
    "org": "Catholic Relief Services",
    "location": "Tawila",
@@ -658,6 +623,28 @@
    "location": "Damazin",
    "closing": "2026-12-16",
    "url": "https://www.sudanjob.net/jobview.php?id=17306",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Capacity Building Officer",
+   "org": "Mercy Corps",
+   "location": "Elobaid",
+   "closing": "2026-12-16",
+   "url": "https://www.sudanjob.net/jobview.php?id=17314",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Cash Transfer Officer",
+   "org": "Mercy Corps",
+   "location": "Elobaid",
+   "closing": "2026-12-16",
+   "url": "https://www.sudanjob.net/jobview.php?id=17317",
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
@@ -826,6 +813,50 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Human Resources & Administration Officer",
+   "org": "Concern Worldwide",
+   "location": "El Geneina, West Darfur",
+   "closing": "2026-12-24",
+   "url": "https://www.sudanjob.net/jobview.php?id=17319",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Programme Manager - Health and Nutrition",
+   "org": "Concern Worldwide",
+   "location": "Seleia, West Darfur",
+   "closing": "2026-12-24",
+   "url": "https://www.sudanjob.net/jobview.php?id=17316",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Programme Officer - Health and Nutrition",
+   "org": "Concern Worldwide",
+   "location": "El Geneina, West Darfur",
+   "closing": "2026-12-24",
+   "url": "https://www.sudanjob.net/jobview.php?id=17318",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Partner Safeguarding Sr. Officer",
+   "org": "Catholic Relief Services",
+   "location": "Zalingei",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17320",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
