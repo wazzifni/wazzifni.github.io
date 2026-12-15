@@ -1,28 +1,6 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "jobs": [
-  {
-   "title": "Financial Consultant  QuickBooks Data Entry",
-   "org": "Human Appeal UK",
-   "location": "Khartoum Main office",
-   "closing": "2026-12-14",
-   "url": "https://www.sudanjob.net/jobview.php?id=17261",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "GRANTS & PARTNERSHIP OFFICER",
-   "org": "Mercy Corps",
-   "location": "Atbara",
-   "closing": "2026-12-14",
-   "url": "https://www.sudanjob.net/jobview.php?id=17308",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
   {
    "title": "Grants and Compliance Officer",
    "org": "CIVIC",
@@ -343,6 +321,17 @@
    ]
   },
   {
+   "title": "Supply Chain Officer",
+   "org": "Save the Children International",
+   "location": "Nertiti, Central Darfur",
+   "closing": "2026-12-20",
+   "url": "https://www.sudanjob.net/jobview.php?id=17334",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
    "title": "MEAL Manager",
    "org": "ZOA International",
    "location": "Khartoum",
@@ -406,6 +395,61 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Accountability Officer",
+   "org": "INTERSOS",
+   "location": "Sudan roving",
+   "closing": "2026-12-22",
+   "url": "https://www.sudanjob.net/jobview.php?id=17337",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Information Management Officer",
+   "org": "INTERSOS",
+   "location": "Sudan roving",
+   "closing": "2026-12-22",
+   "url": "https://www.sudanjob.net/jobview.php?id=17338",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Procurement Officer-Khartoum",
+   "org": "Mercy Corps",
+   "location": "Khartoum",
+   "closing": "2026-12-22",
+   "url": "https://www.sudanjob.net/jobview.php?id=17335",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior Subawards Officer-Khartoum",
+   "org": "Mercy Corps",
+   "location": "Khartoum",
+   "closing": "2026-12-22",
+   "url": "https://www.sudanjob.net/jobview.php?id=17336",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Water & Habitat Officer",
+   "org": "ICRC",
+   "location": "Damazin",
+   "closing": "2026-12-23",
+   "url": "https://www.sudanjob.net/jobview.php?id=17333",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -515,94 +559,6 @@
    "closing": "2027-01-07",
    "url": "https://www.sudanjob.net/jobview.php?id=17327",
    "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "PURCHASING OFFICER",
-   "org": "MSF France",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/purchasing-officer-khartoum-4/",
-   "source": "sudancareer.com",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "TRANSPORT AND CUSTOMS SUPERVISOR",
-   "org": "MSF France",
-   "location": "Port Sudan",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/transport-and-customs-supervisor-port-sudan-2/",
-   "source": "sudancareer.com",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "MECHANIC",
-   "org": "MSF Holland",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/mechanic-khartoum-2/",
-   "source": "sudancareer.com",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "SPECIALIZED TECHNICIAN",
-   "org": "MSF Holland",
-   "location": "Gedaref / Tenyba",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/specialized-technician-gedaref-tenyba/",
-   "source": "sudancareer.com",
-   "regions": [
-    "القضارف"
-   ]
-  },
-  {
-   "title": "Child Protection in Emergencies Officer",
-   "org": "Plan International",
-   "location": "Al Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/child-protection-in-emergencies-officer/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Health & Nutrition Coordinator",
-   "org": "Plan International",
-   "location": "El Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/health-nutrition-coordinator-elobaid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Monitoring, Evaluation, Research and Learning & Accountability Officer",
-   "org": "Plan International",
-   "location": "Al Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/merl-officer-al-obaid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Safeguarding Officer",
-   "org": "Plan International",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/safeguarding-officer-khartoum/",
-   "source": "sudancareer.com",
    "regions": [
     "الخرطوم"
    ]
