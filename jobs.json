@@ -1,72 +1,6 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "jobs": [
-  {
-   "title": "Site Management Assistant",
-   "org": "Danish Refugee Council",
-   "location": "EL-Obeid",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17302",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "WASH & Infrastructure Assistant",
-   "org": "Danish Refugee Council",
-   "location": "EL-Obeid",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17301",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "WASH & Infrastructure Team Leader",
-   "org": "Danish Refugee Council",
-   "location": "EL-Obeid",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17300",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Assistant & Information Management Officer",
-   "org": "ICRC",
-   "location": "Damazin",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17306",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Capacity Building Officer",
-   "org": "Mercy Corps",
-   "location": "Elobaid",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17314",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Cash Transfer Officer",
-   "org": "Mercy Corps",
-   "location": "Elobaid",
-   "closing": "2026-12-16",
-   "url": "https://www.sudanjob.net/jobview.php?id=17317",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
   {
    "title": "MECHANIC - Readvertisement",
    "org": "Medecins Sans Frontieres Holland",
@@ -564,12 +498,100 @@
    ]
   },
   {
+   "title": "NAFAJ Community Mobilization",
+   "org": "Concern Worldwide",
+   "location": "(2) El Fula, (2) Al Odeya, (2) Al Lagowa, West Kordofan State",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17348",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
+   "title": "NAFAJ Programme Manager",
+   "org": "Concern Worldwide",
+   "location": "El Fula, West Kordofan State (with regular field visits to other programme locations; As Salam, Al Idia, Al Lagowa",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17349",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
+   "title": "NAFAJ Programme Officer",
+   "org": "Concern Worldwide",
+   "location": "El Fula, West Kordofan State (with regular field visits to other programme locations; As Salam, Al Idia, Al Lagowa",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17347",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
+   "title": "Deputy Health and Nutrition Manager",
+   "org": "World Relief",
+   "location": "Sudan, at an agreed duty station, with regular travel to all assigned Area Offices and project locations",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17350",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Roving Partnerships Coordinator",
+   "org": "Save the Children International",
+   "location": "Khartoum",
+   "closing": "2026-12-30",
+   "url": "https://www.sudanjob.net/jobview.php?id=17351",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "COUNTRY COORDINATOR SUPPORT",
+   "org": "MSF Belgium",
+   "location": "Khartoum",
+   "closing": "2026-12-31",
+   "url": "https://sudancareer.com/msf/country-coordinator-support-khartoum/",
+   "source": "sudancareer.com",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "COUNTRY COORDINATOR SUPPORT",
+   "org": "Medecins Sans Frontieres Belgium",
+   "location": "Khartoum",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17339",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "Operations Officer",
    "org": "HALO",
    "location": "Khartoum",
    "closing": "2027-01-07",
    "url": "https://www.sudanjob.net/jobview.php?id=17327",
    "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Supply Chain Associate",
+   "org": "IOM",
+   "location": "Khartoum",
+   "closing": "",
+   "url": "https://sudancareer.com/iom/supply-chain-associate-khartoum-3/",
+   "source": "sudancareer.com",
    "regions": [
     "الخرطوم"
    ]
@@ -616,50 +638,6 @@
    "source": "sudancareer.com",
    "regions": [
     "القضارف"
-   ]
-  },
-  {
-   "title": "Child Protection in Emergencies Officer",
-   "org": "Plan International",
-   "location": "Al Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/child-protection-in-emergencies-officer/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Health & Nutrition Coordinator",
-   "org": "Plan International",
-   "location": "El Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/health-nutrition-coordinator-elobaid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Monitoring, Evaluation, Research and Learning & Accountability Officer",
-   "org": "Plan International",
-   "location": "Al Obaid",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/merl-officer-al-obaid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Safeguarding Officer",
-   "org": "Plan International",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/plan-international/safeguarding-officer-khartoum/",
-   "source": "sudancareer.com",
-   "regions": [
-    "الخرطوم"
    ]
   }
  ]
