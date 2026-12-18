@@ -1,61 +1,6 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "jobs": [
-  {
-   "title": "MECHANIC - Readvertisement",
-   "org": "Medecins Sans Frontieres Holland",
-   "location": "Khartoum",
-   "closing": "2026-12-17",
-   "url": "https://www.sudanjob.net/jobview.php?id=17272",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "PURCHASING OFFICER  KHARTOUM",
-   "org": "Medecins sans Frontieres France",
-   "location": "Khartoum",
-   "closing": "2026-12-17",
-   "url": "https://www.sudanjob.net/jobview.php?id=17296",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "TRANSPORT AND CUSTOMS SUPERVISOR  (PORT SUDAN)",
-   "org": "Medecins sans Frontieres France",
-   "location": "Port Sudan",
-   "closing": "2026-12-17",
-   "url": "https://www.sudanjob.net/jobview.php?id=17292",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Environmental and Social Safeguards (ESS) Officer",
-   "org": "Mercy Corps",
-   "location": "1 in Dongola- 1 in Atbara",
-   "closing": "2026-12-17",
-   "url": "https://www.sudanjob.net/jobview.php?id=17325",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "MEAL Officer",
-   "org": "Premiere Urgence Internationale",
-   "location": "Khartoum",
-   "closing": "2026-12-17",
-   "url": "https://www.sudanjob.net/jobview.php?id=17313",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Human Resources Officer Senior",
    "org": "Catholic Relief Services",
@@ -498,6 +443,193 @@
    ]
   },
   {
+   "title": "Odoo ERP Officer",
+   "org": "JASMAR",
+   "location": "Khartoum",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17352",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Finance Manager",
+   "org": "War Child Canada",
+   "location": "Khartoum with Field Travel required",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17373",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Operations Manager",
+   "org": "War Child Canada",
+   "location": "Khartoum with Field Travel required",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17376",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Program Manager I- Safe and Dignified Programming",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur / El-Genaina",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17368",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Program Manager II  Capacity Strengthening",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur / El-Genaina",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17370",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Project Manager I  Commodity Compliance",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur / El-Genaina",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17371",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Project Manager I  Commodity Risk Monitoring",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17362",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Project Officer- MEAL",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17365",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Safe and Dignified Programming Senior Project Officer (SPO).",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17366",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officer- Community Engagement and Targeting",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17375",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officer- Digital Programming",
+   "org": "Catholic Relief Services",
+   "location": "North Darfur, Tawila.",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17355",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officer- MEAL",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17364",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officer- Nutrition",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17374",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Senior Project Officers  Capacity Strengthening.",
+   "org": "Catholic Relief Services",
+   "location": "North Darfur - Tawila.",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17354",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Sr. Project Officer  Commodity Compliance",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17363",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Sr. Project Officer  Commodity Risk Monitoring",
+   "org": "Catholic Relief Services",
+   "location": "East Darfur - El Deian",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17377",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Sr. Project Officer - CRM Data and Reporting - El Genina",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur / El-Genaina",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17367",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
    "title": "NAFAJ Community Mobilization",
    "org": "Concern Worldwide",
    "location": "(2) El Fula, (2) Al Odeya, (2) Al Lagowa, West Kordofan State",
@@ -550,6 +682,28 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "MEAL Assistant",
+   "org": "Action Against Hunger Spain",
+   "location": "Kadugli",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17361",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
+   "title": "Senior Project Officer - Community Extension and Capacity Building.",
+   "org": "Catholic Relief Services",
+   "location": "Aljazeera Madani",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17372",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
