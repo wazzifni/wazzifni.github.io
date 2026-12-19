@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "jobs": [
-  {
-   "title": "Human Resources Officer Senior",
-   "org": "Catholic Relief Services",
-   "location": "Khartoum",
-   "closing": "2026-12-18",
-   "url": "https://www.sudanjob.net/jobview.php?id=17268",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Finance Associate",
    "org": "JASMAR",
@@ -674,6 +663,17 @@
    ]
   },
   {
+   "title": "Senior Finance and Administration Officer",
+   "org": "SIHA",
+   "location": "El-Gezira - Sudan",
+   "closing": "2026-12-30",
+   "url": "https://www.sudanjob.net/jobview.php?id=17378",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "Roving Partnerships Coordinator",
    "org": "Save the Children International",
    "location": "Khartoum",
@@ -693,6 +693,17 @@
    "source": "sudanjob.net",
    "regions": [
     "كردفان"
+   ]
+  },
+  {
+   "title": "Senior Project Officer – Community Extension and Capacity Building",
+   "org": "CRS",
+   "location": "Madani",
+   "closing": "2026-12-31",
+   "url": "https://sudancareer.com/crs/senior-project-officer-community-extension-and-capacity-building/",
+   "source": "sudancareer.com",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -781,17 +792,6 @@
    "source": "sudancareer.com",
    "regions": [
     "الخرطوم"
-   ]
-  },
-  {
-   "title": "SPECIALIZED TECHNICIAN",
-   "org": "MSF Holland",
-   "location": "Gedaref / Tenyba",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/specialized-technician-gedaref-tenyba/",
-   "source": "sudancareer.com",
-   "regions": [
-    "القضارف"
    ]
   }
  ]
