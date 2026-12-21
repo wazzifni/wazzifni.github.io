@@ -1,138 +1,6 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "jobs": [
-  {
-   "title": "MEAL Officer",
-   "org": "Danish Refugee Council",
-   "location": "Omdurman",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17276",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Partnership Officer",
-   "org": "Danish Refugee Council",
-   "location": "Omdurman",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17274",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Protection Assistant",
-   "org": "Danish Refugee Council",
-   "location": "Omdurman",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17278",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Protection Officer",
-   "org": "Danish Refugee Council",
-   "location": "Omdurman",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17277",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Country Assistant HR Coordinator",
-   "org": "GOAL Ireland",
-   "location": "Port Sudan / Omdurman",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17304",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Information Management Officer - Area-Based Coordination (ABC) Platform",
-   "org": "HOPE",
-   "location": "Al-Fula /West Kordofan",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17331",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Mental Health and Psychosocial Support (MHPSS) Officer",
-   "org": "HOPE",
-   "location": "Kosti/ White Nile",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17332",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "SKILLED LABOURER",
-   "org": "Medecins Sans Frontieres Holland",
-   "location": "Portsudan",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17283",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Monitoring and Evaluations Coordinator-Dongola",
-   "org": "Mercy Corps",
-   "location": "Dongola",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17330",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Monitoring Evaluation Accountability and Learning (MEAL) Manager",
-   "org": "Norwegian Church Aid",
-   "location": "Gedarif",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17218",
-   "source": "sudanjob.net",
-   "regions": [
-    "القضارف"
-   ]
-  },
-  {
-   "title": "Supply Chain Officer",
-   "org": "Save the Children International",
-   "location": "Nertiti, Central Darfur",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17334",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "MEAL Manager",
-   "org": "ZOA International",
-   "location": "Khartoum",
-   "closing": "2026-12-20",
-   "url": "https://www.sudanjob.net/jobview.php?id=17322",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Market System Development Officer - Atbara",
    "org": "Mercy Corps",
@@ -376,6 +244,17 @@
    ]
   },
   {
+   "title": "Technical Advisor",
+   "org": "Concern Worldwide",
+   "location": "Abujubeiha",
+   "closing": "2026-12-25",
+   "url": "https://www.sudanjob.net/jobview.php?id=17389",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
+   ]
+  },
+  {
    "title": "Funding and Programme Coordination Manager",
    "org": "ForAfrika",
    "location": "Sudan, fully based in country (Khartoum, with travel to Port Sudan on needs basis)",
@@ -608,6 +487,116 @@
    ]
   },
   {
+   "title": "PURCHASING OFFICER  KHARTOUM",
+   "org": "Medecins sans Frontieres France",
+   "location": "Khartoum",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17296",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "TRANSPORT AND CUSTOMS SUPERVISOR  (PORT SUDAN)",
+   "org": "Medecins sans Frontieres France",
+   "location": "Port Sudan",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17292",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
+   "title": "Communications Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17380",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Finance Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17385",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Graduate Intern-Safety & Security Management, Risk and Incident Analysis",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17383",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Health and Nutrition Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17382",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "ICT Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17381",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "MEAL and Programme Development Intern",
+   "org": "World Vision International",
+   "location": "Port Sudan",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17384",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
+   "title": "People and Culture Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17386",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Supply Chain Intern",
+   "org": "World Vision International",
+   "location": "National Office",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17379",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "NAFAJ Community Mobilization",
    "org": "Concern Worldwide",
    "location": "(2) El Fula, (2) Al Odeya, (2) Al Lagowa, West Kordofan State",
@@ -649,6 +638,17 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Welcome Driver",
+   "org": "ICRC",
+   "location": "Khartoum",
+   "closing": "2026-12-29",
+   "url": "https://www.sudanjob.net/jobview.php?id=17388",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
    ]
   },
   {
@@ -729,6 +729,17 @@
    ]
   },
   {
+   "title": "Information Management Officer (WASH Cluster)",
+   "org": "UNICEF",
+   "location": "Port Sudan",
+   "closing": "2027-01-03",
+   "url": "https://sudancareer.com/unicef/information-management-officer-wash-cluster/",
+   "source": "sudancareer.com",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
    "title": "Operations Officer",
    "org": "HALO",
    "location": "Khartoum",
@@ -737,6 +748,17 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior early childhood development (ECD) or education consultant: Proposal development",
+   "org": "International Rescue Committee",
+   "location": "HR POOL",
+   "closing": "2027-01-07",
+   "url": "https://www.sudanjob.net/jobview.php?id=17387",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -770,17 +792,6 @@
    "source": "sudancareer.com",
    "regions": [
     "بورتسودان"
-   ]
-  },
-  {
-   "title": "MECHANIC",
-   "org": "MSF Holland",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/msf/mechanic-khartoum-2/",
-   "source": "sudancareer.com",
-   "regions": [
-    "الخرطوم"
    ]
   }
  ]
