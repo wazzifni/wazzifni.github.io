@@ -1,160 +1,6 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "jobs": [
-  {
-   "title": "Country MEAL and Knowledge Management Manager",
-   "org": "CARE International in Sudan",
-   "location": "Khartoum With Frequent Travel to CIS sub-offices",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17309",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Funding and Reporting Coordinator",
-   "org": "CARE International in Sudan",
-   "location": "Khartoum with Frequent travel to the field offices where needed",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17310",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Risk and Compliance Manager",
-   "org": "CARE International in Sudan",
-   "location": "Khartoum with up to 40% travel to field locations",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17311",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Senior Risk and Compliance Officer",
-   "org": "CARE International in Sudan",
-   "location": "Khartoum with travel to field locations",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17312",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Information Management (IM) Officer",
-   "org": "Humanity and Inclusion",
-   "location": "Khartoum",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17307",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Accountability Officer",
-   "org": "INTERSOS",
-   "location": "Sudan roving",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17337",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Case Management Team Leader",
-   "org": "INTERSOS",
-   "location": "Red Sea State",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17342",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Case worker - GBV",
-   "org": "INTERSOS",
-   "location": "Port Sudan, Red Sea.",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17343",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Case worker - PwSN",
-   "org": "INTERSOS",
-   "location": "Red Sea State",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17344",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Information Management Officer",
-   "org": "INTERSOS",
-   "location": "Sudan roving",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17338",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Social worker - GBV",
-   "org": "INTERSOS",
-   "location": "Red Sea State",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17345",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Social worker - PwSN",
-   "org": "INTERSOS",
-   "location": "Red Sea State",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17346",
-   "source": "sudanjob.net",
-   "regions": [
-    "بورتسودان"
-   ]
-  },
-  {
-   "title": "Procurement Officer-Khartoum",
-   "org": "Mercy Corps",
-   "location": "Khartoum",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17335",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "Senior Subawards Officer-Khartoum",
-   "org": "Mercy Corps",
-   "location": "Khartoum",
-   "closing": "2026-12-22",
-   "url": "https://www.sudanjob.net/jobview.php?id=17336",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "Water & Habitat Officer",
    "org": "ICRC",
@@ -300,6 +146,41 @@
    ]
   },
   {
+   "title": "Health and Nutrition Field Coordinator",
+   "org": "Sudanes American Physicians Association",
+   "location": "Tendalti Locality, White Nile State, Sudan",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17408",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض"
+   ]
+  },
+  {
+   "title": "Information Management Officer",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile Sudan",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17413",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "MEAL Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile Sudan",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17411",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
    "title": "PSEA and Safeguarding Officer",
    "org": "Sudanes American Physicians Association",
    "location": "White Nile State (Kosti and Tendalti)",
@@ -311,14 +192,25 @@
    ]
   },
   {
+   "title": "Procurement and Logistics Officer",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, Sudan",
+   "closing": "2026-12-26",
+   "url": "https://www.sudanjob.net/jobview.php?id=17409",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض"
+   ]
+  },
+  {
    "title": "WASH AND INFECTION PREVENTION AND CONTROL (IPC) OFFICER",
    "org": "Sudanes American Physicians Association",
-   "location": "Khartoum",
+   "location": "Kosti",
    "closing": "2026-12-26",
    "url": "https://www.sudanjob.net/jobview.php?id=17405",
    "source": "sudanjob.net",
    "regions": [
-    "الخرطوم"
+    "النيل الأبيض"
    ]
   },
   {
@@ -608,6 +500,28 @@
    ]
   },
   {
+   "title": "Premises Assistant",
+   "org": "ICRC",
+   "location": "Khartoum",
+   "closing": "2026-12-29",
+   "url": "https://sudancareer.com/icrc/premises-assistant-khartoum/",
+   "source": "sudancareer.com",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Premises Maintenance Officer",
+   "org": "ICRC",
+   "location": "Port Sudan",
+   "closing": "2026-12-29",
+   "url": "https://sudancareer.com/icrc/premises-maintenance-officer-port-sudan/",
+   "source": "sudancareer.com",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
    "title": "Welcome Driver",
    "org": "ICRC",
    "location": "Khartoum",
@@ -861,6 +775,28 @@
    ]
   },
   {
+   "title": "DEPUTY FINANCE HEAD OF DEPARTMENT",
+   "org": "Solidarites International",
+   "location": "Khartoum",
+   "closing": "2027-01-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17414",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "LOGISTICS DEPARTMENT ASSISTANT- COO",
+   "org": "Solidarites International",
+   "location": "Khartoum",
+   "closing": "2027-01-06",
+   "url": "https://www.sudanjob.net/jobview.php?id=17410",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "Operations Officer",
    "org": "HALO",
    "location": "Khartoum",
@@ -883,36 +819,38 @@
    ]
   },
   {
-   "title": "Supply Chain Associate",
-   "org": "IOM",
-   "location": "Khartoum",
-   "closing": "",
-   "url": "https://sudancareer.com/iom/supply-chain-associate-khartoum-3/",
-   "source": "sudancareer.com",
+   "title": "Senior GBV Program Officer- Prevention",
+   "org": "Norwegian Church Aid",
+   "location": "Gedaref (70% Khartoum with possibility of relocation)",
+   "closing": "2027-01-07",
+   "url": "https://www.sudanjob.net/jobview.php?id=17412",
+   "source": "sudanjob.net",
    "regions": [
-    "الخرطوم"
+    "الخرطوم",
+    "القضارف"
    ]
   },
   {
-   "title": "PURCHASING OFFICER",
-   "org": "MSF France",
-   "location": "Khartoum",
+   "title": "Driver",
+   "org": "UNOPS",
+   "location": "Kassala, Port Sudan",
    "closing": "",
-   "url": "https://sudancareer.com/msf/purchasing-officer-khartoum-4/",
+   "url": "https://sudancareer.com/unops/driver-kassala-port-sudan/",
    "source": "sudancareer.com",
    "regions": [
-    "الخرطوم"
+    "بورتسودان",
+    "كسلا"
    ]
   },
   {
-   "title": "TRANSPORT AND CUSTOMS SUPERVISOR",
-   "org": "MSF France",
-   "location": "Port Sudan",
+   "title": "Primary Health Care (PHC) Officer",
+   "org": "UNV",
+   "location": "Khartoum",
    "closing": "",
-   "url": "https://sudancareer.com/msf/transport-and-customs-supervisor-port-sudan-2/",
+   "url": "https://sudancareer.com/unv/primary-health-care-officer-khartoum/",
    "source": "sudancareer.com",
    "regions": [
-    "بورتسودان"
+    "الخرطوم"
    ]
   }
  ]
