@@ -1,17 +1,6 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "jobs": [
-  {
-   "title": "Water & Habitat Officer",
-   "org": "ICRC",
-   "location": "Damazin",
-   "closing": "2026-12-23",
-   "url": "https://www.sudanjob.net/jobview.php?id=17333",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
   {
    "title": "Human Resources & Administration Officer",
    "org": "Concern Worldwide",
@@ -157,9 +146,9 @@
    ]
   },
   {
-   "title": "Information Management Officer",
+   "title": "Information Management Officers",
    "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, and Blue Nile Sudan",
+   "location": "White Nile State Office, Kosti, and Blue Nile State  Sudan",
    "closing": "2026-12-26",
    "url": "https://www.sudanjob.net/jobview.php?id=17413",
    "source": "sudanjob.net",
@@ -192,14 +181,15 @@
    ]
   },
   {
-   "title": "Procurement and Logistics Officer",
+   "title": "Procurement and Logistics Officers",
    "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, Sudan",
+   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
    "closing": "2026-12-26",
    "url": "https://www.sudanjob.net/jobview.php?id=17409",
    "source": "sudanjob.net",
    "regions": [
-    "النيل الأبيض"
+    "النيل الأبيض",
+    "النيل الأزرق"
    ]
   },
   {
@@ -368,6 +358,18 @@
    ]
   },
   {
+   "title": "Finance Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
+   "closing": "2026-12-27",
+   "url": "https://www.sudanjob.net/jobview.php?id=17417",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
    "title": "Communications Intern",
    "org": "World Vision International",
    "location": "National Office",
@@ -504,8 +506,8 @@
    "org": "ICRC",
    "location": "Khartoum",
    "closing": "2026-12-29",
-   "url": "https://sudancareer.com/icrc/premises-assistant-khartoum/",
-   "source": "sudancareer.com",
+   "url": "https://www.sudanjob.net/jobview.php?id=17422",
+   "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
    ]
@@ -515,8 +517,8 @@
    "org": "ICRC",
    "location": "Port Sudan",
    "closing": "2026-12-29",
-   "url": "https://sudancareer.com/icrc/premises-maintenance-officer-port-sudan/",
-   "source": "sudancareer.com",
+   "url": "https://www.sudanjob.net/jobview.php?id=17421",
+   "source": "sudanjob.net",
    "regions": [
     "بورتسودان"
    ]
@@ -596,6 +598,17 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Loader",
+   "org": "ICRC",
+   "location": "Port Sudan",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17416",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
    ]
   },
   {
@@ -687,6 +700,17 @@
    ]
   },
   {
+   "title": "Health and Nutrition Officer",
+   "org": "Sudanes American Physicians Association",
+   "location": "Blue Nile State ,Damazeen,Sudan",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17418",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأزرق"
+   ]
+  },
+  {
    "title": "ICT Officer",
    "org": "Sudanes American Physicians Association",
    "location": "Khartoum",
@@ -775,6 +799,28 @@
    ]
   },
   {
+   "title": "TRANSPORT AND CUSTOMS SUPERVISOR",
+   "org": "Medecins sans Frontieres",
+   "location": "Khartoum",
+   "closing": "2027-01-04",
+   "url": "https://www.sudanjob.net/jobview.php?id=17419",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Liaison & Safety Officer",
+   "org": "Danish Refugee Council",
+   "location": "Omdurman",
+   "closing": "2027-01-05",
+   "url": "https://www.sudanjob.net/jobview.php?id=17423",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
    "title": "DEPUTY FINANCE HEAD OF DEPARTMENT",
    "org": "Solidarites International",
    "location": "Khartoum",
@@ -794,6 +840,17 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior Project Officer - Gender, Protection and Social Inclusion",
+   "org": "Catholic Relief Services",
+   "location": "Aljazeera Madani",
+   "closing": "2027-01-07",
+   "url": "https://www.sudanjob.net/jobview.php?id=17420",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -828,6 +885,17 @@
    "regions": [
     "الخرطوم",
     "القضارف"
+   ]
+  },
+  {
+   "title": "Finance Officer",
+   "org": "AID POINT",
+   "location": "Khartoum",
+   "closing": "2027-01-10",
+   "url": "https://www.sudanjob.net/jobview.php?id=17415",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
    ]
   },
   {
