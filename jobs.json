@@ -1,50 +1,6 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "jobs": [
-  {
-   "title": "Human Resources & Administration Officer",
-   "org": "Concern Worldwide",
-   "location": "El Geneina, West Darfur",
-   "closing": "2026-12-24",
-   "url": "https://www.sudanjob.net/jobview.php?id=17319",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Programme Manager - Health and Nutrition",
-   "org": "Concern Worldwide",
-   "location": "Seleia, West Darfur",
-   "closing": "2026-12-24",
-   "url": "https://www.sudanjob.net/jobview.php?id=17316",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Programme Officer - Health and Nutrition",
-   "org": "Concern Worldwide",
-   "location": "El Geneina, West Darfur",
-   "closing": "2026-12-24",
-   "url": "https://www.sudanjob.net/jobview.php?id=17318",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Armed Forces and Security (FAS) Program Assistant",
-   "org": "ICRC",
-   "location": "Damazin",
-   "closing": "2026-12-24",
-   "url": "https://www.sudanjob.net/jobview.php?id=17341",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
   {
    "title": "Roving Sr. Procurement Officer",
    "org": "Catholic Relief Services",
@@ -132,75 +88,6 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
-   ]
-  },
-  {
-   "title": "Health and Nutrition Field Coordinator",
-   "org": "Sudanes American Physicians Association",
-   "location": "Tendalti Locality, White Nile State, Sudan",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17408",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Information Management Officers",
-   "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, and Blue Nile State  Sudan",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17413",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "النيل الأزرق"
-   ]
-  },
-  {
-   "title": "MEAL Officers",
-   "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, and Blue Nile Sudan",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17411",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "النيل الأزرق"
-   ]
-  },
-  {
-   "title": "PSEA and Safeguarding Officer",
-   "org": "Sudanes American Physicians Association",
-   "location": "White Nile State (Kosti and Tendalti)",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17404",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
-   ]
-  },
-  {
-   "title": "Procurement and Logistics Officers",
-   "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17409",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "النيل الأزرق"
-   ]
-  },
-  {
-   "title": "WASH AND INFECTION PREVENTION AND CONTROL (IPC) OFFICER",
-   "org": "Sudanes American Physicians Association",
-   "location": "Kosti",
-   "closing": "2026-12-26",
-   "url": "https://www.sudanjob.net/jobview.php?id=17405",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض"
    ]
   },
   {
@@ -358,18 +245,6 @@
    ]
   },
   {
-   "title": "Finance Officers",
-   "org": "Sudanes American Physicians Association",
-   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
-   "closing": "2026-12-27",
-   "url": "https://www.sudanjob.net/jobview.php?id=17417",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأبيض",
-    "النيل الأزرق"
-   ]
-  },
-  {
    "title": "Communications Intern",
    "org": "World Vision International",
    "location": "National Office",
@@ -491,6 +366,98 @@
    ]
   },
   {
+   "title": "Finance Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17417",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "Health and Nutrition Field Coordinator",
+   "org": "Sudanes American Physicians Association",
+   "location": "Tendalti Locality, White Nile State, Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17408",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض"
+   ]
+  },
+  {
+   "title": "Health and Nutrition Officer",
+   "org": "Sudanes American Physicians Association",
+   "location": "Blue Nile State ,Damazeen,Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17418",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "Information Management Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile State  Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17413",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "MEAL Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17411",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "PSEA and Safeguarding Officer",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State (Kosti and Tendalti)",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17404",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض"
+   ]
+  },
+  {
+   "title": "Procurement and Logistics Officers",
+   "org": "Sudanes American Physicians Association",
+   "location": "White Nile State Office, Kosti, and Blue Nile State Sudan",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17409",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض",
+    "النيل الأزرق"
+   ]
+  },
+  {
+   "title": "WASH AND INFECTION PREVENTION AND CONTROL (IPC) OFFICER",
+   "org": "Sudanes American Physicians Association",
+   "location": "Kosti",
+   "closing": "2026-12-28",
+   "url": "https://www.sudanjob.net/jobview.php?id=17405",
+   "source": "sudanjob.net",
+   "regions": [
+    "النيل الأبيض"
+   ]
+  },
+  {
    "title": "Deputy Health and Nutrition Manager",
    "org": "World Relief",
    "location": "Sudan, at an agreed duty station, with regular travel to all assigned Area Offices and project locations",
@@ -535,6 +502,17 @@
    ]
   },
   {
+   "title": "Project Lead",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2026-12-29",
+   "url": "https://www.sudanjob.net/jobview.php?id=17406",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
    "title": "Risk and Compliance Officer Sr",
    "org": "Catholic Relief Services",
    "location": "West Darfur / El-Genaina",
@@ -543,6 +521,17 @@
    "source": "sudanjob.net",
    "regions": [
     "دارفور"
+   ]
+  },
+  {
+   "title": "Partnership Officer",
+   "org": "Danish Refugee Council",
+   "location": "EL-Obeid",
+   "closing": "2026-12-30",
+   "url": "https://www.sudanjob.net/jobview.php?id=17428",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
    ]
   },
   {
@@ -613,17 +602,6 @@
   },
   {
    "title": "COUNTRY COORDINATOR SUPPORT",
-   "org": "MSF Belgium",
-   "location": "Khartoum",
-   "closing": "2026-12-31",
-   "url": "https://sudancareer.com/msf/country-coordinator-support-khartoum/",
-   "source": "sudancareer.com",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
-  {
-   "title": "COUNTRY COORDINATOR SUPPORT",
    "org": "Medecins Sans Frontieres Belgium",
    "location": "Khartoum",
    "closing": "2026-12-31",
@@ -631,17 +609,6 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
-   ]
-  },
-  {
-   "title": "Project Lead",
-   "org": "Mercy Corps",
-   "location": "Kassala",
-   "closing": "2026-12-31",
-   "url": "https://www.sudanjob.net/jobview.php?id=17406",
-   "source": "sudanjob.net",
-   "regions": [
-    "كسلا"
    ]
   },
   {
@@ -700,17 +667,6 @@
    ]
   },
   {
-   "title": "Health and Nutrition Officer",
-   "org": "Sudanes American Physicians Association",
-   "location": "Blue Nile State ,Damazeen,Sudan",
-   "closing": "2026-12-31",
-   "url": "https://www.sudanjob.net/jobview.php?id=17418",
-   "source": "sudanjob.net",
-   "regions": [
-    "النيل الأزرق"
-   ]
-  },
-  {
    "title": "ICT Officer",
    "org": "Sudanes American Physicians Association",
    "location": "Khartoum",
@@ -719,6 +675,17 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Hygiene Promotion and Shelter (HP/Shelter) Officer",
+   "org": "Triangle Generation Humanitaire",
+   "location": "Nyala - Covering other locations",
+   "closing": "2026-12-31",
+   "url": "https://www.sudanjob.net/jobview.php?id=17425",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
    ]
   },
   {
@@ -777,6 +744,39 @@
    ]
   },
   {
+   "title": "HR Officer",
+   "org": "ICRC",
+   "location": "Port Sudan",
+   "closing": "2027-01-03",
+   "url": "https://www.sudanjob.net/jobview.php?id=17424",
+   "source": "sudanjob.net",
+   "regions": [
+    "بورتسودان"
+   ]
+  },
+  {
+   "title": "CARM Officer",
+   "org": "Mercy Corps",
+   "location": "Aljazera",
+   "closing": "2027-01-03",
+   "url": "https://www.sudanjob.net/jobview.php?id=17430",
+   "source": "sudanjob.net",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "LIAISON ASSISTANT",
+   "org": "Mercy Corps",
+   "location": "Kassala",
+   "closing": "2027-01-03",
+   "url": "https://www.sudanjob.net/jobview.php?id=17429",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
    "title": "Information Management Officer (WASH Cluster)",
    "org": "UNICEF",
    "location": "Port Sudan",
@@ -811,6 +811,17 @@
   },
   {
    "title": "Liaison & Safety Officer",
+   "org": "DRC",
+   "location": "Omdurman",
+   "closing": "2027-01-05",
+   "url": "https://sudancareer.com/drc/liaison-safety-officer-omdurman/",
+   "source": "sudancareer.com",
+   "regions": [
+    "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Liaison & Safety Officer",
    "org": "Danish Refugee Council",
    "location": "Omdurman",
    "closing": "2027-01-05",
@@ -840,6 +851,17 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior Project Officer – Gender, Protection and Social Inclusion",
+   "org": "CRS",
+   "location": "Madani",
+   "closing": "2027-01-07",
+   "url": "https://sudancareer.com/crs/senior-project-officer-gender-protection-and-social-inclusion/",
+   "source": "sudancareer.com",
+   "regions": [
+    "مناطق أخرى"
    ]
   },
   {
@@ -896,6 +918,28 @@
    "source": "sudanjob.net",
    "regions": [
     "الخرطوم"
+   ]
+  },
+  {
+   "title": "Human Resources Officer - Roving",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur (El Geneina) may be deployed to any CRS field office based on operational needs",
+   "closing": "2027-01-11",
+   "url": "https://www.sudanjob.net/jobview.php?id=17427",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
+   "title": "Pharmacist-Warehouse Manager",
+   "org": "Catholic Relief Services",
+   "location": "West Darfur / El-Genaina",
+   "closing": "2027-01-11",
+   "url": "https://www.sudanjob.net/jobview.php?id=17426",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
    ]
   },
   {
