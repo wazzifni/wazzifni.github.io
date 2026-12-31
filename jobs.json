@@ -1,61 +1,6 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "jobs": [
-  {
-   "title": "Risk and Compliance Officer Sr",
-   "org": "Catholic Relief Services",
-   "location": "West Darfur / El-Genaina",
-   "closing": "2026-12-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17390",
-   "source": "sudanjob.net",
-   "regions": [
-    "دارفور"
-   ]
-  },
-  {
-   "title": "Partnership Officer",
-   "org": "DRC",
-   "location": "Elobeid",
-   "closing": "2026-12-30",
-   "url": "https://sudancareer.com/drc/partnership-officer-elobeid/",
-   "source": "sudancareer.com",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Partnership Officer",
-   "org": "Danish Refugee Council",
-   "location": "EL-Obeid",
-   "closing": "2026-12-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17428",
-   "source": "sudanjob.net",
-   "regions": [
-    "كردفان"
-   ]
-  },
-  {
-   "title": "Senior Finance and Administration Officer",
-   "org": "SIHA",
-   "location": "El-Gezira - Sudan",
-   "closing": "2026-12-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17378",
-   "source": "sudanjob.net",
-   "regions": [
-    "مناطق أخرى"
-   ]
-  },
-  {
-   "title": "Roving Partnerships Coordinator",
-   "org": "Save the Children International",
-   "location": "Khartoum",
-   "closing": "2026-12-30",
-   "url": "https://www.sudanjob.net/jobview.php?id=17351",
-   "source": "sudanjob.net",
-   "regions": [
-    "الخرطوم"
-   ]
-  },
   {
    "title": "MEAL Assistant",
    "org": "Action Against Hunger Spain",
@@ -277,6 +222,28 @@
    ]
   },
   {
+   "title": "Translator and Interpreter",
+   "org": "Humanity and Inclusion",
+   "location": "Khartoum",
+   "closing": "2027-01-02",
+   "url": "https://www.sudanjob.net/jobview.php?id=17466",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Admin (Finance & HR) & Liaison Officer",
+   "org": "Triangle Generation Humanitaire",
+   "location": "Golo  Central Darfur with supporting Tawila office & other locations when needed",
+   "closing": "2027-01-02",
+   "url": "https://www.sudanjob.net/jobview.php?id=17472",
+   "source": "sudanjob.net",
+   "regions": [
+    "دارفور"
+   ]
+  },
+  {
    "title": "HR Officer",
    "org": "ICRC",
    "location": "Port Sudan",
@@ -385,6 +352,17 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "Shelter and Settlement Team Leader",
+   "org": "Danish Refugee Council",
+   "location": "El-Obeid",
+   "closing": "2027-01-05",
+   "url": "https://www.sudanjob.net/jobview.php?id=17473",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
    ]
   },
   {
@@ -554,6 +532,28 @@
    ]
   },
   {
+   "title": "Nutrition Officer under WFP Project",
+   "org": "Plan International",
+   "location": "Kassala",
+   "closing": "2027-01-07",
+   "url": "https://www.sudanjob.net/jobview.php?id=17475",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
+   "title": "Project Coordinator under WFP Project",
+   "org": "Plan International",
+   "location": "Kassala",
+   "closing": "2027-01-07",
+   "url": "https://www.sudanjob.net/jobview.php?id=17474",
+   "source": "sudanjob.net",
+   "regions": [
+    "كسلا"
+   ]
+  },
+  {
    "title": "Finance Officer",
    "org": "AID POINT",
    "location": "Khartoum",
@@ -620,6 +620,39 @@
    ]
   },
   {
+   "title": "Access, Safety and Security Coordinator",
+   "org": "Action Against Hunger Spain",
+   "location": "Khartoum",
+   "closing": "2027-01-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17470",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior Grants and Reporting Officer",
+   "org": "Action Against Hunger Spain",
+   "location": "Khartoum",
+   "closing": "2027-01-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17467",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
+   "title": "Senior Partnerships Officer",
+   "org": "Action Against Hunger Spain",
+   "location": "Khartoum",
+   "closing": "2027-01-13",
+   "url": "https://www.sudanjob.net/jobview.php?id=17468",
+   "source": "sudanjob.net",
+   "regions": [
+    "الخرطوم"
+   ]
+  },
+  {
    "title": "Senior Project Officer Commodity Operations",
    "org": "Catholic Relief Services",
    "location": "Zalingei",
@@ -639,6 +672,17 @@
    "source": "sudanjob.net",
    "regions": [
     "مناطق أخرى"
+   ]
+  },
+  {
+   "title": "WATSAN SUPERVISOR",
+   "org": "Medecins sans Frontieres Spain",
+   "location": "NORTH KORDOFAN - EL OBEID",
+   "closing": "2027-01-14",
+   "url": "https://www.sudanjob.net/jobview.php?id=17476",
+   "source": "sudanjob.net",
+   "regions": [
+    "كردفان"
    ]
   },
   {
